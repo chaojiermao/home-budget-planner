@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget, Kept Simple</title>
+<meta name="description" content="HomeLedger is a household budget site: plan the month, track every expense, save toward goals and never miss a bill.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 3 14h3.5v13h7v-8h5v8h7V14H29L16 3z"/></svg>
+    <span class="brand-name">HomeLedger</span>
+    <span class="brand-tag">household budget</span>
+  </a>
+  <nav class="mainnav" aria-label="Sections">
+    <a href="#/" data-route="dashboard">Dashboard</a>
+    <a href="#/planner" data-route="planner">Budget Planner</a>
+    <a href="#/tracker" data-route="tracker">Expense Tracker</a>
+    <a href="#/goals" data-route="goals">Savings Goals</a>
+    <a href="#/bills" data-route="bills">Bills &amp; Reports</a>
+  </nav>
+  <p class="month-label">November 2026</p>
+</header>
+<main id="view" aria-live="polite"></main>
+<footer class="sitefoot">
+  <p>HomeLedger — a household budget site. Sample data for the Alvarez household, November 2026. Your edits are saved in this browser only.</p>
+  <p><button type="button" id="reset-sample" class="linklike">Reset sample data</button></p>
+</footer>
+</body>
+</html>
